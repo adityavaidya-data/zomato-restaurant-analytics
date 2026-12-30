@@ -138,9 +138,9 @@ function start() {
   const sh = (k, s) => { const o = gl.createShader(k); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(o)); return o; };
   prog = gl.createProgram();
   gl.attachShader(prog, sh(gl.VERTEX_SHADER, `attribute vec2 a,b;attribute vec4 m;uniform vec2 res;uniform float t,dpr,ma,mb,time,sa,sb;varying vec4 c;
-    const vec3 R=vec3(1.,.353,.235),G=vec3(.647,.81,.31),Y=vec3(.95,.70,.24),D=vec3(.54,.45,.39);
+    const vec3 R=vec3(1.,.24,.31),G=vec3(1.,.78,.33),Y=vec3(.81,.79,.84),D=vec3(.43,.41,.46);
     vec4 col(float k){float r=m.x;bool un=r<1.05;
-      if(m.w>.5)return vec4(.50,.38,.30,k>1.5&&k<2.5?.85:0.);
+      if(m.w>.5)return vec4(.50,.48,.56,k>1.5&&k<2.5?.85:0.);
       if(k<.5)return un?vec4(R,.55):r<3.95?vec4(mix(D,Y,clamp((r-2.6)/1.2,0.,1.)),.7):vec4(G,.98);
       if(k<1.5)return un?vec4(R,.98):vec4(G,.66);
       if(k<2.5)return m.z<.5?vec4(G,.75):vec4(Y,.95);
@@ -157,7 +157,7 @@ function start() {
   V = N + land.length / 2; const D = new Float32Array(V * 4); for (let i = 0; i < V; i++) i < N ? D.set([F.r[i] / 10, (rnd[i] + .001) * (F.b[i] ? -1 : 1), F.ct[i] === INDIA ? 0 : 1, 0], i * 4) : D.set([0, rnd[i % N], 0, 1], i * 4);
   const buf = (name, n, data) => { const b = gl.createBuffer(), l = gl.getAttribLocation(prog, name); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, data, gl.DYNAMIC_DRAW); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, n, gl.FLOAT, false, 0, 0); return b; };
   A = new Float32Array(V * 2).fill(-99); B = new Float32Array(V * 2).fill(-99); bufA = buf('a', 2, A); bufB = buf('b', 2, B); buf('m', 4, D);
-  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.clearColor(20 / 255, 13 / 255, 10 / 255, 1);
+  gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.clearColor(12 / 255, 12 / 255, 15 / 255, 1);
 }
 const up = () => { gl.bindBuffer(gl.ARRAY_BUFFER, bufA); gl.bufferSubData(gl.ARRAY_BUFFER, 0, A); gl.bindBuffer(gl.ARRAY_BUFFER, bufB); gl.bufferSubData(gl.ARRAY_BUFFER, 0, B); };
 function go(s, jump) {
