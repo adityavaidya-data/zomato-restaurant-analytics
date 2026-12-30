@@ -41,7 +41,7 @@
 
 [![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Zomato_dashboard1/Zomatodashboard)
 
-**Power BI** ([download](powerbi/Zomato_dashboard.pbit)): the data is inside the file and loads when you open it.
+**Power BI** ([download](powerbi/Zomato_dashboard.pbix)): two pages, with the data inside the file.
 
 ![Power BI ratings page](images/dashboard_powerbi_ratings.png)
 ![Power BI food and places page](images/dashboard_powerbi_food.png)
@@ -56,7 +56,7 @@
 |---|---|
 | [`sql`](sql) | Setup and 14 questions in MySQL |
 | [`report`](report) | Every question with its query, result and meaning |
-| [`powerbi`](powerbi) | Two-page Power BI dashboard, saved as a template with the data inside |
+| [`powerbi`](powerbi) | Two-page Power BI dashboard with the data inside |
 | [`excel`](excel) | Dashboard with country and price dropdowns, with the restaurant data |
 | [`docs`](docs) | The interactive story (plain HTML, CSS, JavaScript and WebGL) |
 | [`images`](images) | Charts used on this page |
