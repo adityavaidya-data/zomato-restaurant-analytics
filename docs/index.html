@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zomato: 9,551 restaurants, one point each</title>
+<meta name="description" content="9,551 Zomato restaurants, one point of light each. A data story by Aditya Vaidya.">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:dark;--bg:#140d0a;--up:#251812;--ink:#fdf3e7;--mut:#c9b09c;--win:#ff5a3c;--lose:#a5cf4f;--oth:#8a7263;--line:#4a3428;--mid:#f2b33d}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:900;line-height:1.03;letter-spacing:-.025em;text-wrap:balance}a{color:inherit}
+.w{color:#ff7f64}.m{color:var(--mid)}.l{color:#b9e066}
+button,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--win);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#story{position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+#lab{position:absolute;inset:0;pointer-events:none;transition:opacity .35s}
+#lab span{position:absolute;font-size:14px;line-height:1.2;white-space:nowrap;text-shadow:0 0 6px var(--bg),0 0 2px var(--bg),0 0 12px var(--bg)}
+#lab b{font-size:19px;font-weight:800;display:block}#lab .ax{color:var(--mut)}
+#lab .c{text-align:center}#lab i{position:absolute;background:#fdf3e7;opacity:.75;height:1.5px;transform-origin:0 0}
+#load{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:var(--mut);font-size:15px}
+#steps{position:relative;margin-top:-100vh;margin-top:-100svh}
+.step{min-height:135vh;display:flex;align-items:center;padding:0 max(5vw,18px);pointer-events:none}
+.step>div{width:min(390px,34vw);pointer-events:auto}
+.step:first-child{min-height:100vh;min-height:100svh}
+.step:first-child>div{width:min(500px,37vw)}.step h1{font-size:clamp(34px,4.1vw,62px)}.step h2{font-size:clamp(30px,3.3vw,46px)}
+.step p{margin-top:18px;color:#ecdccb}.step .by{color:var(--mut);font-size:15px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:7px}
+@media(max-width:820px){.step:first-child>div{width:100%}.step{align-items:flex-end;padding-bottom:5vh}.step>div{width:100%;background:#140d0ae8;border-radius:18px;padding:18px}.step h1{font-size:31px}.step h2{font-size:28px}.step p{margin-top:10px;font-size:16px;line-height:1.45}#lab span{font-size:12px}#lab b{font-size:15px}}
+</style>
+<main>
+<section id="story"><div id="stage"><canvas id="gl" role="img" aria-label="9,551 points, one for each restaurant, first drawn as a map of Delhi and nearby cities"></canvas><div id="lab"></div><p id="load" role="status">Placing 9,551 restaurants</p></div>
+<div id="steps">
+<article class="step"><div><h1>More than one in five Zomato ratings aren’t ratings at all</h1><p>Every point is a real restaurant in and around Delhi, placed at its own address. The <b class="w">red ones</b> show 1.0 out of 5, the worst score there is.</p><p>They didn’t earn it. Hardly anyone had voted yet.</p><p class="key"><span style="--c:var(--lose)">Rated</span><span style="--c:var(--win)">Shows 1.0</span></p><p class="by">A data story by Aditya Vaidya. Scroll to move the restaurants.</p></div></article>
+<article class="step"><div><h2>Nine in ten are in India</h2><p>The full list has 9,551 restaurants in 15 countries. India holds <b class="l">8,652</b> of them, and most of those are in Delhi and the cities next to it.</p><p>Every other country has only a small sample, so this is a story about India.</p></div></article>
+<article class="step"><div><h2>A wall of 1.0s</h2><p>Here is every rating, from 1.0 to 4.9. <b class="w">2,148 restaurants</b> sit at exactly 1.0, and then there is almost nothing until 2.2.</p><p>Count that wall and the average is 2.9. Leave it out and it is <b class="l">3.4</b>.</p></div></article>
+<article class="step"><div><h2>Four votes make a rating</h2><p>All 2,148 have between 0 and 3 votes. From the 4th vote on, not one restaurant shows 1.0.</p><p>After that, popular places score higher: <b class="m">3.0</b> on average with 4 to 10 votes, <b class="l">4.2</b> with more than 1,000.</p></div></article>
+<article class="step"><div><h2>Dearer places score higher, up to a point</h2><p>In India, 4% of the cheapest rated restaurants reach 4.0. At price level 3 it is <b class="l">31%</b>. Level 4 costs twice as much and does no better.</p><p class="key"><span style="--c:var(--lose)">4.0 and above</span><span style="--c:var(--mid)">3.0 to 3.9</span><span style="--c:var(--oth)">Below 3.0</span></p></div></article>
+<article class="step"><div><h2>Taking bookings doesn’t make you better</h2><p>Restaurants that take bookings average 3.55, the rest 3.31. That looks like a win.</p><p>But dearer places take more bookings. Compare within the same price level and it flips: at levels 3 and 4, places <b class="l">without</b> bookings score higher.</p><p class="key"><span style="--c:var(--mid)">Takes bookings</span><span style="--c:var(--lose)">No bookings</span></p></div></article>
+<article class="step"><div><h2>North Indian leads the menu</h2><p>Each circle is a main cuisine, sized by how many restaurants cook it. Green points are rated 4.0 or more.</p><p>In India, places serving European food average <b class="l">3.9</b>. Sweet shops, listed as Mithai, average <b class="m">3.1</b>.</p></div></article>
+</div></section>
+<style>
+.band{padding:clamp(56px,8vw,120px) max(5vw,18px);position:relative;background:var(--bg)}.in{max-width:1180px;margin:auto}
+.band h2{font-size:clamp(32px,4.6vw,60px);max-width:18ch}.lead{margin-top:16px;max-width:60ch;color:#ecdccb}
+#food{background:var(--lose);color:#161c06}#food .lead{color:#2b360f}
+.rt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,80px);margin-top:40px;align-items:start}
+#food label{display:block;font-weight:600;margin-bottom:18px}#food select{display:block;width:100%;height:52px;margin-top:6px;padding:0 14px;border:2px solid #161c06;border-radius:12px;background:#dcefb4;color:#161c06;font-size:17px;color-scheme:light}
+#food :focus-visible{outline-color:#161c06}
+#say{font-size:clamp(20px,2.2vw,26px);line-height:1.35;font-weight:600;max-width:34ch}
+#menu{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid #161c06}#menu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:13px 0;border-bottom:1px solid #161c0655}
+#menu b{font-size:21px;font-weight:800;line-height:1.2}#menu strong{font-size:26px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}#menu strong{text-align:right}#menu span{font-size:15px}#menu span:last-child{text-align:right}
+.small{font-size:15px;margin-top:22px;max-width:60ch}
+@media(max-width:760px){.rt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="food"><div class="in"><h2>Dinner for two, on your budget</h2><p class="lead">Pick an area and a cuisine. The best rated places with at least 50 votes come first.</p>
+<div class="rt"><div><label for="fa">Area<select id="fa"></select></label><label for="fc">Cuisine<select id="fc"></select></label><label for="fb">Most you want to spend<select id="fb"><option value="300">₹300</option><option value="500">₹500</option><option value="1000" selected>₹1,000</option><option value="2000">₹2,000</option><option value="1e9">Any amount</option></select></label></div>
+<div aria-live="polite"><p id="say"></p><ul id="menu"></ul></div></div>
+<p class="small">Only restaurants in India. This is an old snapshot, so prices and ratings have changed and some places may have closed.</p></div></section>
+<style>
+.adv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,60px);margin-top:48px}.adv h3{font-size:24px;line-height:1.15;font-weight:800;margin-top:12px}.adv p{margin-top:8px;color:#e6d5c5}
+.two{display:grid;gap:7px}.two div{display:flex;align-items:center;gap:10px;font-weight:800;font-variant-numeric:tabular-nums}.two i{height:26px;border-radius:6px;background:var(--win);width:var(--v)}.two .b i{background:var(--lose)}.two small{font-weight:400;font-size:14px;color:var(--mut);display:block;line-height:1.2}
+.two div{flex-wrap:wrap}.two small{flex-basis:100%}
+@media(max-width:820px){.adv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--up)"><div class="in"><h2>What Zomato could do about it</h2><div class="adv" id="adv"></div></div></section>
+<style>
+#sql .tabs{display:flex;gap:8px;overflow-x:auto;margin-top:36px;padding:4px}#sql .tabs button{flex:none;min-height:44px;padding:0 18px;border-radius:22px;border:1.5px solid var(--line);background:none;cursor:pointer}#sql .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.code{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:22px;align-items:start}pre{margin:0;padding:22px;background:#0b0705;border-radius:16px;overflow-x:auto;font:14px/1.6 ui-monospace,Consolas,monospace;color:#f0e2d3}.kw{color:#ff9a7f}.st{color:#c5e67f}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:9px 0 9px 12px;border-bottom:1px solid var(--line);font-size:15px}td:first-child,th:first-child{text-align:left;padding-left:0}th{color:var(--mut);font-weight:400}
+#copy{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--win);color:#1a0f0a;font-weight:700;cursor:pointer;margin-top:14px}
+.note{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 60px;margin-top:64px;color:#e6d5c5}.note h3{color:var(--ink);font-size:20px;margin-bottom:6px}
+footer{padding:48px max(5vw,18px);border-top:1px solid var(--line)}footer .in{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between}footer a{display:inline-block;padding:10px 0;margin-right:22px}
+@media(max-width:820px){.code,.note{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sql"><div class="in"><h2>The SQL behind it</h2><p class="lead">Fourteen questions, answered in MySQL. Four of them are here with their real results.</p><div class="tabs" id="tabs"></div><div class="code"><div><pre id="q" tabindex="0"></pre><button id="copy" type="button">Copy query</button></div><div style="overflow-x:auto"><table id="res"></table></div></div>
+<div class="note"><div><h3>What counts as not rated</h3><p>The restaurant shows exactly 1.0 and has 0 to 3 votes. The data has no label for this. It follows from the pattern: no restaurant with 4 or more votes shows 1.0.</p></div><div><h3>Why mostly India</h3><p>Other countries have between 4 and 434 restaurants, and their costs are in other currencies. Price and booking comparisons use India only.</p></div><div><h3>What the map leaves out</h3><p>About 500 restaurants in the data have no location. They are missing from the maps and counted everywhere else.</p></div><div><h3>Data and tools</h3><p>A public Zomato restaurant dataset. MySQL for the analysis, Tableau and Excel for the dashboards.</p></div></div></div></section>
+</main>
+<footer><div class="in"><p><b>Aditya Vaidya</b>, data analyst in Pune</p><p><a href="https://github.com/adityavaidya-data/zomato-restaurant-analytics">Project on GitHub</a><a href="https://adityavaidya-data.github.io">Portfolio</a><a href="https://www.linkedin.com/in/aaditya1305">LinkedIn</a></p></div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
