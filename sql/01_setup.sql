@@ -61,8 +61,9 @@ FROM restaurants r
 JOIN country c ON r.CountryCode = c.CountryCode;
 
 -- cuisines are stored like "North Indian, Chinese", this gives one row per cuisine
+-- DISTINCT because a few restaurants list the same cuisine twice
 CREATE OR REPLACE VIEW v_cuisines AS
-SELECT
+SELECT DISTINCT
     v.id,
     v.country,
     v.real_rating,
