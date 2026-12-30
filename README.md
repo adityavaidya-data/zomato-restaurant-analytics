@@ -2,7 +2,7 @@
 
 **More than one in five Zomato ratings aren't ratings at all.** This project looks at 9,551 restaurants in 15 countries to find out what a rating really tells you, and what goes with a good one.
 
-### [Interactive story](https://adityavaidya-data.github.io/zomato-restaurant-analytics/) · [Report (PDF)](report/Zomato_Restaurant_Report.pdf) · [Excel dashboard](excel/Zomato_dashboard.xlsx) · [SQL](sql)
+### [Interactive story](https://adityavaidya-data.github.io/zomato-restaurant-analytics/) · [Tableau dashboard](https://public.tableau.com/views/Zomato_dashboard_17986598707730/Zomatodashboard) · [Report (PDF)](report/Zomato_Restaurant_Report.pdf) · [Excel dashboard](excel/Zomato_dashboard.xlsx) · [SQL](sql)
 
 [![Restaurants around Delhi, with the unrated ones in red](images/01_delhi_map.jpg)](https://adityavaidya-data.github.io/zomato-restaurant-analytics/)
 
@@ -35,9 +35,17 @@
 
 **The booking chart is worth a second look.** Overall, places that take bookings rate higher (3.55 against 3.31). Within price levels 3 and 4 it is the other way round. Dearer places take more bookings, and that is what lifts the overall number.
 
-## Excel dashboard
+## The dashboards
 
-[Download it](excel/Zomato_dashboard.xlsx), then pick a country or price level. Every number is a formula on the restaurant list.
+**Tableau** ([open it live](https://public.tableau.com/views/Zomato_dashboard_17986598707730/Zomatodashboard)): click any bar to filter everything else.
+
+[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Zomato_dashboard_17986598707730/Zomatodashboard)
+
+**Power BI** ([download](powerbi/Zomato_dashboard.pbit)): the data is inside the file and loads when you open it.
+
+![Power BI ratings page](images/dashboard_powerbi_ratings.png)
+
+**Excel** ([download](excel/Zomato_dashboard.xlsx)): pick a country or price level. Every number is a formula on the restaurant list.
 
 ![Excel dashboard](images/dashboard_excel.png)
 
@@ -47,6 +55,7 @@
 |---|---|
 | [`sql`](sql) | Setup and 14 questions in MySQL |
 | [`report`](report) | Every question with its query, result and meaning |
+| [`powerbi`](powerbi) | Two-page Power BI dashboard, saved as a template with the data inside |
 | [`excel`](excel) | Dashboard with country and price dropdowns, with the restaurant data |
 | [`docs`](docs) | The interactive story (plain HTML, CSS, JavaScript and WebGL) |
 | [`images`](images) | Charts used on this page |
